@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Indomarco.API/Indomarco.API.csproj" />
+  <Project Path="Indomarco.Application/Indomarco.Application.csproj" />
+  <Project Path="Indomarco.ConsoleApp/Indomarco.ConsoleApp.csproj" />
+  <Project Path="Indomarco.Domain/Indomarco.Domain.csproj" />
+  <Project Path="Indomarco.Infrastructure/Indomarco.Infrastructure.csproj" />
+</Solution>
